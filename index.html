@@ -739,7 +739,7 @@
             <div class="bg-gray-50 p-3 rounded-2xl border border-gray-200">
               <label class="block text-xs font-bold text-gray-700 mb-1">هل لديك كود خصم؟</label>
               <div class="flex gap-2">
-                <input type="text" id="coupon-input" placeholder="أدخل الكود هنا (مثال: SHOBAK30)" class="flex-grow px-3 py-2 rounded-xl border border-gray-300 text-xs uppercase font-mono focus:outline-none focus:ring-1 focus:ring-[#781329]">
+                <input type="text" id="coupon-input" placeholder="أدخل كود الخصم هنا" class="flex-grow px-3 py-2 rounded-xl border border-gray-300 text-xs uppercase font-mono focus:outline-none focus:ring-1 focus:ring-[#781329]">
                 <button id="apply-coupon-btn" class="bg-[#781329] text-white text-xs font-bold px-4 py-2 rounded-xl hover:bg-[#600f21] transition-colors">تطبيق</button>
               </div>
               <div id="coupon-message" class="hidden text-[11px] font-bold mt-1.5"></div>
@@ -1659,7 +1659,7 @@
       const cleanCode = (code || '').trim().toUpperCase();
       const msgEl = document.getElementById('coupon-message');
 
-      if (cleanCode === 'SHOBAK30' || cleanCode === 'افتتاح' || cleanCode === 'خصم30') {
+      if (cleanCode === 'افتتاح' || cleanCode === 'خصم30') {
         appliedCoupon = { code: cleanCode, percent: 30 };
         if (msgEl) {
           msgEl.textContent = '🎉 تم تطبيق كود الخصم 30% بنجاح!';
