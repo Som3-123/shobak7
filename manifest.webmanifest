@@ -1,0 +1,90 @@
+{
+  "id": "./",
+  "name": "مطعم شباك 7 | SHOBAK 7",
+  "short_name": "شباك 7",
+  "description": "أشهى الفطائر الطازجة، برجر السماش بلحم حسيل بلدي، والساندويتشات المشوية — اطلب مباشرة عبر واتساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#781329",
+  "theme_color": "#781329",
+  "categories": [
+    "food",
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "البرجر",
+      "short_name": "البرجر",
+      "description": "برجر السماش لحم حسيل بلدي والدجاج المقرمش",
+      "url": "./index.html?cat=burgers#menu",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "الفطائر (الفطور)",
+      "short_name": "الفطائر",
+      "description": "فطائر الصباح الطازجة من 5 ص إلى 12 م",
+      "url": "./index.html?cat=fatayer#menu",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "الساندويتشات",
+      "short_name": "الساندويتشات",
+      "description": "كباب، شيش طاووق، وزنجر مشوي وطازج",
+      "url": "./index.html?cat=sandwiches#menu",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
